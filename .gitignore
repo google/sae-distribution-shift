@@ -1,0 +1,89 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ---- Virtual environments ----
+venv/
+.venv/
+env/
+.env
+ENV/
+env.bak/
+venv.bak/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ---- Data, corpora, tokenized shards ----
+# These are large and reproducible from prepare_corpus.py; do not commit.
+data/
+corpora/
+shards/
+*.bin
+*.idx
+*.npy
+*.mmap
+*.arrow
+
+# ---- Model checkpoints & SAEs ----
+# Base model and SAE checkpoints are large; regenerate via training scripts.
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+checkpoints/
+ckpt/
+models/
+saes/
+
+# ---- Experiment outputs & logs ----
+# Keep summary.csv and figures if you want them versioned; ignore raw logs/runs.
+runs/
+outputs/
+logs/
+wandb/
+mlruns/
+
+# ---- OS / editor cruft ----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ---- Secrets / credentials (never commit) ----
+.env
+.env.*
+*.key
+*.pem
+secrets.yaml
+credentials.json
+.hf_token
+.huggingface/
