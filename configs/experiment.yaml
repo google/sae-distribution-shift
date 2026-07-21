@@ -1,0 +1,73 @@
+# Documented configuration (single source of truth). Several scripts take these
+# as command-line flags; keep this file in sync with scripts/ if you edit either.
+
+base_model:
+  architecture: gpt2          # 124M GPT-2 arch
+  n_layers: 12
+  d_model: 768
+  n_heads: 12
+  context_length: 1024
+  vocab_size: 50257           # GPT-2 BPE (embedding padded to 50304)
+  pretrain_corpus: fineweb-edu
+  pretrain_tokens: 10.0e9
+  epochs: 1
+  total_steps: 19073
+  total_batch_size: 524288    # tokens per optimizer step (2^19)
+  lr_schedule: cosine
+  max_lr: 6.0e-4
+  final_val_loss: 3.0732
+  hellaswag_acc: 0.3027
+  checkpoint_name: model_19072.pt   # model_gpt.load_gpt() expects this in cwd
+
+hook:
+  point: mlp_out
+  layers: [3, 6, 9]
+
+distributions:
+  reference: {name: fineweb,   hf_id: HuggingFaceFW/fineweb-edu, hf_config: sample-10BT, text_field: text}
+  shifts:
+    - {name: wikipedia, hf_id: wikimedia/wikipedia,        hf_config: 20231101.en, text_field: text}     # mild
+    - {name: code,      hf_id: codeparrot/codeparrot-clean, hf_config: null,        text_field: content}  # strong
+  tokenizer: gpt2
+  min_chars: 100
+  shard_size_tokens: 100000000
+
+sae:
+  type: top_k
+  expansion_factor: 8         # d_sae = 6144
+  k: 32
+  tied_decoder: true
+  unit_norm_decoder: true
+  optimizer: adam
+  lr: 3.0e-4
+  train_steps: 60000
+  batch_size: 8192
+  seeds: {reference_dictionary: 0, reference_ceiling: 1, shift: 0}
+
+recoverability:
+  match: cosine_best
+  calibration: null_ceiling
+  anchor_statistic: median
+  tau: 0.5
+
+severity:
+  metric: mmd2
+  kernel: linear
+  secondary: fvu_gap
+
+causal:
+  method: single_feature_ablation
+  effect_metric: kl
+  n_each: 100
+  n_batches: 60
+
+statistics:
+  primary: partial_correlation
+  controls: [log_frequency, layer]
+  pooled_bootstrap_iters: 5000
+  perband_bootstrap_iters: 10000
+  report_bands: 3
+
+figures:
+  pdf_fonttype: 42
+  dpi: 160

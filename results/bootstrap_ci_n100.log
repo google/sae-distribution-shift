@@ -1,0 +1,23 @@
+layer           shift      band n        corr              95% CI   P(r>0)   verdict
+--------------------------------------------------------------------------------------
+layer_3_point_C code       0    52      0.309   [ 0.06178, 0.52966]   0.9918   positive (excludes 0)
+layer_3_point_C code       1    52      0.266   [-0.01891, 0.52395]   0.9665   ~zero (CI straddles 0)
+layer_3_point_C code       2    54      0.137   [-0.14995, 0.39606]   0.8248   ~zero (CI straddles 0)
+layer_3_point_C wikipedia  0    58      0.001   [-0.26422, 0.25928]   0.5043   ~zero (CI straddles 0)
+layer_3_point_C wikipedia  1    57      0.336   [ 0.09323, 0.54203]   0.9958   positive (excludes 0)
+layer_3_point_C wikipedia  2    59      0.221   [-0.08675, 0.46550]   0.9194   ~zero (CI straddles 0)
+layer_6_point_C code       0    57      0.148   [-0.11465, 0.38361]   0.8698   ~zero (CI straddles 0)
+layer_6_point_C code       1    56      0.539   [ 0.32926, 0.71233]   1.0000   positive (excludes 0)
+layer_6_point_C code       2    59      0.310   [ 0.06722, 0.50969]   0.9919   positive (excludes 0)
+layer_6_point_C wikipedia  0    60      0.046   [-0.21450, 0.26836]   0.6327   ~zero (CI straddles 0)
+layer_6_point_C wikipedia  1    60      0.483   [ 0.26327, 0.67931]   1.0000   positive (excludes 0)
+layer_6_point_C wikipedia  2    62      0.328   [ 0.03290, 0.54237]   0.9842   positive (excludes 0)
+layer_9_point_C code       0    56      0.124   [-0.15621, 0.35675]   0.8159   ~zero (CI straddles 0)
+layer_9_point_C code       1    56      0.275   [ 0.00022, 0.55604]   0.9750   positive (excludes 0)
+layer_9_point_C code       2    58      0.493   [ 0.32063, 0.65372]   1.0000   positive (excludes 0)
+layer_9_point_C wikipedia  0    56      0.098   [-0.14538, 0.37299]   0.7751   ~zero (CI straddles 0)
+layer_9_point_C wikipedia  1    55      0.385   [ 0.16582, 0.56796]   0.9993   positive (excludes 0)
+layer_9_point_C wikipedia  2    57     -0.229   [-0.38921,-0.04590]   0.0086   NEGATIVE (excludes 0)
+--------------------------------------------------------------------------------------
+Reading: 'positive (excludes 0)' = real positive signal. '~zero' = noise, not evidence against the thesis. 'NEGATIVE' = genuinely negative, must explain.
+P(r>0) is the bootstrap fraction of resamples with positive correlation (closer to 1.0 = stronger one-sided evidence).

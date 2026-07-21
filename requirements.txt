@@ -1,0 +1,15 @@
+# Core dependencies for the SAE distribution-shift pipeline.
+#
+# These are known-good minimums. For an exact-reproducibility pin, REGENERATE
+# from the environment that produced the paper's results:
+#
+#     pip freeze > requirements.txt
+#
+torch>=2.0
+numpy>=1.24
+tiktoken>=0.5
+datasets>=2.19
+transformers>=4.40
+matplotlib>=3.7
+tqdm>=4.65
+requests>=2.31

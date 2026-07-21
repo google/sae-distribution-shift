@@ -1,0 +1,32 @@
+layer,shift,frac_computational,mmd2,fvu_gap,null_med,ceil_med,cross_med
+layer_3_point_C,code,0.229,416.83538818359375,0.03720998764038086,0.133,0.942,0.326
+layer_3_point_C,wikipedia,0.656,26.828516006469727,0.011218711733818054,0.133,0.942,0.692
+layer_6_point_C,code,0.194,366.2255859375,0.2803221046924591,0.133,0.882,0.299
+layer_6_point_C,wikipedia,0.589,34.43375015258789,0.012505590915679932,0.133,0.882,0.577
+layer_9_point_C,code,0.150,284.37103271484375,0.10007476806640625,0.133,0.869,0.241
+layer_9_point_C,wikipedia,0.542,42.575828552246094,0.008352726697921753,0.133,0.869,0.534
+
+layer,nesting_fraction(code subset wiki)
+3,0.882
+6,0.865
+9,0.866
+
+layer,shift,freq_band,"corr(index, causal_consistency)",n
+layer_3_point_C,code,0,0.309,52
+layer_3_point_C,code,1,0.266,52
+layer_3_point_C,code,2,0.137,54
+layer_3_point_C,wikipedia,0,0.001,58
+layer_3_point_C,wikipedia,1,0.336,57
+layer_3_point_C,wikipedia,2,0.221,59
+layer_6_point_C,code,0,0.148,57
+layer_6_point_C,code,1,0.539,56
+layer_6_point_C,code,2,0.310,59
+layer_6_point_C,wikipedia,0,0.046,60
+layer_6_point_C,wikipedia,1,0.483,60
+layer_6_point_C,wikipedia,2,0.328,62
+layer_9_point_C,code,0,0.124,56
+layer_9_point_C,code,1,0.275,56
+layer_9_point_C,code,2,0.493,58
+layer_9_point_C,wikipedia,0,0.098,56
+layer_9_point_C,wikipedia,1,0.385,55
+layer_9_point_C,wikipedia,2,-0.229,57

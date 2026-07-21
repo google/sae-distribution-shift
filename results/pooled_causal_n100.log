@@ -1,0 +1,33 @@
+loaded 1024 feature-observations from 6 files
+
+=== POOLED (all shifts, all layers; controls: log-freq + layer) ===
+  [all]  n=1024
+    partial r(index, consistency | freq, layer) = +0.285  95% CI [+0.225, +0.341]  P(r>0)=1.000
+    OLS beta_index (standardized)              = +0.0184  95% CI [+0.0146, +0.0222]  p=2.66e-21
+    verdict: SIGNIFICANT positive
+
+=== BY SHIFT (controls: log-freq + layer) ===
+  [code]  n=500
+    partial r(index, consistency | freq, layer) = +0.310  95% CI [+0.229, +0.390]  P(r>0)=1.000
+    OLS beta_index (standardized)              = +0.0204  95% CI [+0.0149, +0.0259]  p=3.77e-13
+    verdict: SIGNIFICANT positive
+  [wikipedia]  n=524
+    partial r(index, consistency | freq, layer) = +0.190  95% CI [+0.102, +0.278]  P(r>0)=1.000
+    OLS beta_index (standardized)              = +0.0099  95% CI [+0.0055, +0.0143]  p=1.08e-05
+    verdict: SIGNIFICANT positive
+
+=== BY LAYER (controls: log-freq; both shifts pooled) ===
+  [layer_3_point_C]  n=332
+    partial r(index, consistency | freq, layer) = +0.211  95% CI [+0.106, +0.317]  P(r>0)=1.000
+    OLS beta_index (standardized)              = +0.0116  95% CI [+0.0058, +0.0174]  p=9.11e-05
+    verdict: SIGNIFICANT positive
+  [layer_6_point_C]  n=354
+    partial r(index, consistency | freq, layer) = +0.321  95% CI [+0.228, +0.406]  P(r>0)=1.000
+    OLS beta_index (standardized)              = +0.0193  95% CI [+0.0133, +0.0253]  p=2.22e-10
+    verdict: SIGNIFICANT positive
+  [layer_9_point_C]  n=338
+    partial r(index, consistency | freq, layer) = +0.326  95% CI [+0.226, +0.420]  P(r>0)=1.000
+    OLS beta_index (standardized)              = +0.0247  95% CI [+0.0170, +0.0323]  p=2.81e-10
+    verdict: SIGNIFICANT positive
+
+Reading: the POOLED partial correlation is the primary statistic — it tests whether the index predicts causal consistency after removing frequency (the confound) and layer. Per-band CIs (bootstrap_causal_ci.py) are the supporting, lower-powered view.
