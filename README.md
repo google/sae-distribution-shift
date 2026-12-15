@@ -1,8 +1,5 @@
 # Computational or Data-Specific? Distinguishing Sparse Autoencoder Features via Distribution Shift
 
-Code for the paper *"Computational or Data-Specific? Distinguishing Sparse
-Autoencoder Features via Distribution Shift."*
-
 We use **distribution shift** as an instrument to ask whether a sparse
 autoencoder (SAE) feature reflects a model's *computation* or merely a
 statistical regularity of the *data* the SAE was trained on. A feature is
